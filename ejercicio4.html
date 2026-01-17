@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tabla del 9</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #F7FFF7, #CAD2C5);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 30px;
+            color: #2b2d42;
+        }
+        button {
+            padding: 12px 24px;
+            background: #EF233C;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 18px;
+        }
+        #resultado span {
+            display: block;
+            margin: 4px 0;
+            font-size: 20px;
+            background: #8D99AE;
+            color: #F8F9FA;
+            padding: 8px;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Tabla de multiplicar del 9</h1>
+    <button onclick="mostrarTabla()">Mostrar Tabla</button>
+
+    <div id="resultado"></div>
+
+    <script>
+        function mostrarTabla() {
+            let cont = document.getElementById("resultado");
+            cont.innerHTML = "";
+            for (let i = 1; i <= 10; i++) {
+                cont.innerHTML += `<span>9 × ${i} = ${9 * i}</span>`;
+            }
+        }
+    </script>
+</body>
+</html>

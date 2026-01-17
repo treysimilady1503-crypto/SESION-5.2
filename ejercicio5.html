@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pares del 1 al 100</title>
+    <style>
+        body {
+            background: #FFF3B0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 30px;
+            color: #333;
+        }
+        button {
+            padding: 12px 24px;
+            background: #1D3557;
+            color: white;
+            border-radius: 8px;
+            font-size: 18px;
+            border: none;
+            cursor: pointer;
+        }
+        #resultado {
+            margin-top: 20px;
+            font-size: 24px;
+            font-weight: bold;
+            background: #457B9D;
+            color: #F1FAEE;
+            padding: 12px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Contar números pares del 1 al 100</h1>
+    <button onclick="contarPares()">Contar Pares</button>
+
+    <div id="resultado"></div>
+
+    <script>
+        function contarPares() {
+            let contador = 0;
+            for (let i = 1; i <= 100; i++) {
+                if (i % 2 === 0) contador++;
+            }
+            document.getElementById("resultado").textContent =
+                "Cantidad de pares: " + contador;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Múltiplos de 3 hasta 30</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #E9F7EF, #A3E4D7);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 30px;
+            color: #1C2833;
+        }
+        button {
+            padding: 12px 24px;
+            background: #D35400;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+        #resultado span {
+            display: inline-block;
+            margin: 6px;
+            padding: 8px 12px;
+            font-size: 18px;
+            background-color: #2874A6;
+            color: white;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Múltiplos de 3 hasta 30</h1>
+    <button onclick="mostrarMultiplos()">Mostrar Múltiplos</button>
+
+    <div id="resultado"></div>
+
+    <script>
+        function mostrarMultiplos() {
+            let cont = document.getElementById("resultado");
+            cont.innerHTML = "";
+            for (let i = 3; i <= 30; i += 3) {
+                cont.innerHTML += `<span>${i}</span>`;
+            }
+        }
+    </script>
+</body>
+</html>

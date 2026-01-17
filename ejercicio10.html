@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contar Números Mayores a 10</title>
+</head>
+<body>
+  <h2>Contar Números Mayores a 10</h2>
+  <p>Ingresa números separados por coma (ej: 5,12,8,20,3)</p>
+  <input type="text" id="numeros" placeholder="Ej: 5,12,8,20,3">
+  <button onclick="contarMayores()">Contar</button>
+  <p id="resultado"></p>
+
+  <script>
+    function contarMayores() {
+      // Obtener la cadena ingresada y convertirla en array de números
+      let input = document.getElementById("numeros").value;
+      let numeros = input.split(',').map(Number);
+
+      // Filtrar números mayores a 10
+      let mayores = numeros.filter(n => n > 10).length;
+
+      // Mostrar resultado
+      document.getElementById("resultado").innerText = 
+        `Cantidad de números mayores a 10: ${mayores}`;
+    }
+  </script>
+</body>
+</html>

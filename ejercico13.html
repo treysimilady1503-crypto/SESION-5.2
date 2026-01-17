@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Producto de Serie</title>
+    <style>
+        body {
+            background-color: #e6ffe6;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 30px;
+            color: #333;
+        }
+        input, button {
+            padding: 10px;
+            font-size: 16px;
+            margin: 10px;
+        }
+        #resultado {
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #006400;
+        }
+    </style>
+</head>
+<body>
+    <h1>Producto de la serie 1 * 1/2 * 1/3 * ... * 1/n</h1>
+    <label>Ingresa el valor de n:</label>
+    <input type="number" id="n" min="1">
+    <button onclick="productoSerie()">Calcular</button>
+    <div id="resultado"></div>
+
+    <script>
+        function productoSerie() {
+            let n = parseInt(document.getElementById("n").value);
+            let producto = 1;
+            for (let i = 2; i <= n; i++) {
+                producto *= 1 / i;
+            }
+            document.getElementById("resultado").innerHTML = "El producto es: " + producto;
+        }
+    </script>
+</body>
+</html>
